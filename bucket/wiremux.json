@@ -1,12 +1,12 @@
 {
-    "version": "0.12.5",
+    "version": "0.12.6",
     "description": "Wiremux maps Chat Completions, Messages, Responses, Gemini, and Converse through one IR.",
     "homepage": "https://github.com/wiremuxhq/wiremux",
     "license": "MIT|Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/wiremuxhq/wiremux/releases/download/v0.12.5/wiremux-x86_64-pc-windows-msvc.zip",
-            "hash": "ccd81d6c9b081580ad54a3aa18c16ee82ce5f24205a3b1434a08af4f841bc566"
+            "url": "https://github.com/wiremuxhq/wiremux/releases/download/v0.12.6/wiremux-x86_64-pc-windows-msvc.zip",
+            "hash": "ed244ac6ff5c34b780fa2852875389521304d77497fa0a99087f317ea7a8689d"
         }
     },
     "bin": "wiremux.exe",
